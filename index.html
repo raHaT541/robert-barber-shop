@@ -147,6 +147,36 @@ article,.svc,.card,.tile,.spec-card,.serv,.hero-photo,.actionbar{max-width:100%!
     color:#fff!important;border-radius:16px;border-bottom:none!important;min-height:54px}
 }
 </style>
+<style id="mhead-fix">
+/* Mobile header fix 2026-12-15: one menu only, compact logo+tagline */
+@media (max-width:768px){
+  header nav,header button,header .menu-btn,header .burger,header .call,header .callbtn,
+  header .mobile-nav,header .nav-cta,header .tel-top,header .cta,header a.btn{display:none!important}
+  header .wrap,header .hwrap,header .topbar,header .bar,header .nav-in,header .header-in{
+    display:flex!important;align-items:center!important;flex-wrap:nowrap!important;gap:10px!important;
+    padding-top:8px!important;padding-bottom:8px!important;padding-right:72px!important;min-height:0!important}
+  header .logo,header .brand{display:flex!important;align-items:center!important;gap:9px!important;
+    min-width:0!important;max-width:100%!important;flex:1 1 auto!important;overflow:hidden!important;
+    font-size:17px!important;line-height:1.15!important;white-space:nowrap!important}
+  header .logo>span,header .brand>span,header .brand{min-width:0!important;overflow:hidden!important}
+  header .logo br,header .brand br{display:none!important}
+  header .logo img,header .brand img,header .mono img{height:38px!important;width:auto!important;
+    max-width:150px!important;max-height:38px!important;object-fit:contain!important;flex:0 0 auto!important}
+  header .logo svg,header .brand svg{width:36px!important;height:36px!important;flex:0 0 auto!important}
+  header .mark,header .logo-mark,header .mono{width:36px!important;height:36px!important;min-width:36px!important;
+    font-size:14px!important;display:flex!important;align-items:center!important;justify-content:center!important;flex:0 0 auto!important}
+  header .logo-name,header .name,header .brand-name,header .nm,header .logo b,header .brand b{
+    display:block!important;font-size:15.5px!important;line-height:1.15!important;white-space:nowrap!important;
+    overflow:hidden!important;text-overflow:ellipsis!important;max-width:calc(100vw - 140px)!important}
+  header .logo-sub,header .sub,header .brand-sub,header .zn,header .logo small,header .brand small,
+  header .logo>span>span:not(.name):not(.nm),header .brand>span>span:not(.name):not(.brand-name){
+    display:block!important;font-size:10.5px!important;line-height:1.2!important;letter-spacing:.07em!important;
+    white-space:nowrap!important;overflow:hidden!important;text-overflow:ellipsis!important;
+    max-width:calc(100vw - 140px)!important;margin-top:1px!important}
+  header .toli{font-size:20px!important}header .salon,header .eur{font-size:11px!important;letter-spacing:.1em!important}
+  #mmenu-btn{top:8px!important;right:12px!important;width:48px!important;height:44px!important}
+}
+</style>
 </head>
 <body>
 <header><div class="wrap">
